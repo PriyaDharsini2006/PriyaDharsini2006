@@ -1,6 +1,5 @@
 <p align="center">
-    <img src="github-readme-stats-orcin-three-43.vercel.app
-/api?type=waving&color=0:FFAFCC,50:FFC8DD,100:CDB4DB&height=200&section=header&text=Hi%20there,%20I'm%20Priya&fontSize=42&fontColor=6D2E5B&animation=fadeIn&fontAlignY=36" width="100%" alt="Hi there, I'm Priya" />
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFAFCC,50:FFC8DD,100:CDB4DB&height=200&section=header&text=Hi%20there,%20I'm%20Priya&fontSize=42&fontColor=6D2E5B&animation=fadeIn&fontAlignY=36" width="100%" alt="Hi there, I'm Priya" />
 </p>
 
 <p align="center">
@@ -108,20 +107,17 @@
 <h2 align="center">🌸 My GitHub Stats 🌸</h2>
 <p align="center">
    <img align="center" src="https://streak-stats.demolab.com/?user=PriyaDharsini2006&background=FFF0F6&ring=F472B6&fire=E75A9B&currStreakNum=6D2E5B&sideNums=6D2E5B&currStreakLabel=E75A9B&sideLabels=E75A9B&dates=9D6B8A&hide_border=true" alt="Priya" height="139"/>
-   <img align="center" src="github-readme-stats-orcin-three-43.vercel.app
-/api?username=PriyaDharsini2006&show_icons=true&bg_color=FFF0F6&title_color=E75A9B&text_color=6D2E5B&icon_color=C77DFF&hide_border=true&locale=en&cache_seconds=1800" alt="Priya" height="139" />
+   <img align="center" src="https://github-readme-stats-orcin-three-43.vercel.app/api?username=PriyaDharsini2006&show_icons=true&bg_color=FFF0F6&title_color=E75A9B&text_color=6D2E5B&icon_color=C77DFF&hide_border=true&locale=en&cache_seconds=1800" alt="Priya" height="139" />
 </p>
 <br>
 
 <!----------------------------------- Languages Used Section ------------------------------------>
 <h2 align="center">🎀 Languages Used 🎀</h2>
 <p align="center">
-   <img align="center" src="github-readme-stats-orcin-three-43.vercel.app
-/api/top-langs/?username=PriyaDharsini2006&layout=compact&bg_color=FFF0F6&title_color=E75A9B&text_color=6D2E5B&icon_color=C77DFF&hide_border=true&cache_seconds=1800" alt="Priya" height="139"/>
+   <img align="center" src="https://github-readme-stats-orcin-three-43.vercel.app/api/top-langs/?username=PriyaDharsini2006&layout=compact&bg_color=FFF0F6&title_color=E75A9B&text_color=6D2E5B&icon_color=C77DFF&hide_border=true&cache_seconds=1800" alt="Priya" height="139"/>
 </p>
 <br>
 
 <p align="center">
-    <img src="github-readme-stats-orcin-three-43.vercel.app
-/api?type=waving&color=0:CDB4DB,50:FFC8DD,100:FFAFCC&height=100&section=footer" width="100%" alt="" />
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:CDB4DB,50:FFC8DD,100:FFAFCC&height=100&section=footer" width="100%" alt="" />
 </p>
