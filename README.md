@@ -91,14 +91,11 @@
 <h2 align="center">💌 Let's Connect 💌</h2>
 
 <p align="center">
-    <a href="https://linkedin.com/in/venkatesan-tech/">
-        <img align="center" src="https://img.shields.io/badge/LinkedIn-B5838D?style=for-the-badge&logo=linkedin&logoColor=white" alt="https://linkedin.com/in/venkatesan-tech/" />
+    <a href="https://linkedin.com/in/priyadharsinip/">
+        <img align="center" src="https://img.shields.io/badge/LinkedIn-B5838D?style=for-the-badge&logo=linkedin&logoColor=white" alt="https://linkedin.com/in/priyadharsinip/" />
     </a>
-    <a href="https://venkatesan004.hashnode.dev/">
-        <img align="center" src="https://img.shields.io/badge/Hashnode-9D8DF1?style=for-the-badge&logo=hashnode&logoColor=white" alt="https://venkatesan004.hashnode.dev/" />
-    </a>
-    <a title="venkatesangunaraj@gmail.com" href="mailto:venkatesangunaraj@gmail.com">
-        <img align="center" src="https://img.shields.io/badge/Gmail-FF8FAB?style=for-the-badge&logo=gmail&logoColor=white" alt="venkatesangunaraj@gmail.com" />
+    <a title="dharsini15306@gmail.com" href="mailto:dharsini15306@gmail.com">
+        <img align="center" src="https://img.shields.io/badge/Gmail-FF8FAB?style=for-the-badge&logo=gmail&logoColor=white" alt="dharsini15306@gmail.com" />
     </a>
 </p>
 <br>
